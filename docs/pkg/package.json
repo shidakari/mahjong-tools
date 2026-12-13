@@ -1,0 +1,24 @@
+{
+  "name": "mahjong-tools",
+  "type": "module",
+  "collaborators": [
+    "shidakari"
+  ],
+  "description": "Mahjong-related calculation tools",
+  "version": "0.1.0",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shidakari/mahjong-tools"
+  },
+  "files": [
+    "mahjong_tools_bg.wasm",
+    "mahjong_tools.js",
+    "mahjong_tools.d.ts"
+  ],
+  "main": "mahjong_tools.js",
+  "types": "mahjong_tools.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
